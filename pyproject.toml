@@ -12,6 +12,8 @@ keywords = [
     "knowledge-extraction",
 ]
 authors = [{ name = "Thor Whalen" }]
+# None since issue #12's reset. Declared empty, not left out: the licence check asks for it.
+dependencies = []
 
 [project.license]
 text = "mit"
@@ -126,6 +128,15 @@ wheel = true
 enabled = false
 skip_ci_marker = "[skip ci]"
 publish_marker = "[publish]"
+
+[tool.wads.licence]
+# Fails CI when an installed dependency has a copyleft or non-commercial licence, or
+# states none, or one the check does not know (such as "MIT AND GPL-3.0-only"). Clear an
+# audited one in [tool.wads.licence.exceptions]. `wads-licence-check` runs it here.
+enabled = true
+include-extras = []
+unknown-is-failure = true
+unclassified-is-failure = true
 
 [tool.wads.ci.docs]
 enabled = true
