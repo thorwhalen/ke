@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "built_at": "2026-09-22T14:01:18Z",
+  "built_at": "2026-12-23T19:24:49Z",
   "package": {
     "name": "ke",
     "version": "0.1.1",
@@ -9,31 +9,31 @@
   },
   "git": {
     "available": true,
-    "commit": "a468bf9c3fb1af98d7560a931bb2d715f38f67de",
-    "short_commit": "a468bf9",
+    "commit": "b461c2fef5594cfa0287312393c624514289ad35",
+    "short_commit": "b461c2f",
     "branch": "main",
     "tags": [],
     "dirty": false,
     "remote_url": "https://github.com/thorwhalen/ke",
-    "commit_url": "https://github.com/thorwhalen/ke/commit/a468bf9c3fb1af98d7560a931bb2d715f38f67de",
+    "commit_url": "https://github.com/thorwhalen/ke/commit/b461c2fef5594cfa0287312393c624514289ad35",
     "error": null
   },
   "ci": {
     "provider": "github",
     "repository": "thorwhalen/ke",
-    "sha": "a468bf9c3fb1af98d7560a931bb2d715f38f67de",
+    "sha": "b461c2fef5594cfa0287312393c624514289ad35",
     "sha_in_history": true,
     "ref": "refs/heads/main",
     "ref_name": "main",
-    "run_id": "35737226631",
-    "run_url": "https://github.com/thorwhalen/ke/actions/runs/35737226631",
+    "run_id": "51418064910",
+    "run_url": "https://github.com/thorwhalen/ke/actions/runs/51418064910",
     "server_url": "https://github.com"
   },
   "tools": {
-    "epythet": "0.2.12",
-    "sphinx": "9.1.0",
+    "epythet": "0.2.32",
+    "sphinx": "9.1.1",
     "docutils": "0.22.4",
-    "python": "3.12.14"
+    "python": "3.12.16"
   },
   "config": {
     "theme": "auto",
@@ -64,7 +64,7 @@
     "relation": "same",
     "error": null
   },
-  "reproduce": "git clone https://github.com/thorwhalen/ke && cd ke\ngit checkout a468bf9c3fb1af98d7560a931bb2d715f38f67de\npip install \"epythet==0.2.12\"\nepythet quickstart . --ignore tests/ scrap/ examples/",
+  "reproduce": "git clone https://github.com/thorwhalen/ke && cd ke\ngit checkout b461c2fef5594cfa0287312393c624514289ad35\npip install \"epythet==0.2.32\"\nepythet quickstart . --ignore tests/ scrap/ examples/",
   "warnings": [],
   "alignment": {
     "aligned": true,

@@ -5,7 +5,7 @@ orphan: true
 
 # About this build
 
-This documentation was built on **2026-09-22 14:01 UTC** from commit <a href="https://github.com/thorwhalen/ke/commit/a468bf9c3fb1af98d7560a931bb2d715f38f67de"><code>a468bf9</code></a> on branch <code>main</code>, for **ke 0.1.1** (from <code>pyproject.toml</code>).
+This documentation was built on **2026-12-23 19:24 UTC** from commit <a href="https://github.com/thorwhalen/ke/commit/b461c2fef5594cfa0287312393c624514289ad35"><code>b461c2f</code></a> on branch <code>main</code>, for **ke 0.1.1** (from <code>pyproject.toml</code>).
 
 :::{note}
 Nothing suggests a mismatch: the tree was clean at the commit above, and the documented version is the one on PyPI.
@@ -15,7 +15,7 @@ Nothing suggests a mismatch: the tree was clean at the commit above, and the doc
 
 | | |
 |---|---|
-| Commit | <a href="https://github.com/thorwhalen/ke/commit/a468bf9c3fb1af98d7560a931bb2d715f38f67de"><code>a468bf9c3fb1af98d7560a931bb2d715f38f67de</code></a> |
+| Commit | <a href="https://github.com/thorwhalen/ke/commit/b461c2fef5594cfa0287312393c624514289ad35"><code>b461c2fef5594cfa0287312393c624514289ad35</code></a> |
 | Branch | <code>main</code> |
 | Tags at this commit | none |
 | Working tree | clean |
@@ -26,18 +26,18 @@ Nothing suggests a mismatch: the tree was clean at the commit above, and the doc
 | | |
 |---|---|
 | Repository | <code>thorwhalen/ke</code> |
-| Run | <a href="https://github.com/thorwhalen/ke/actions/runs/35737226631">35737226631</a> |
+| Run | <a href="https://github.com/thorwhalen/ke/actions/runs/51418064910">51418064910</a> |
 | Ref | <code>refs/heads/main</code> |
-| Event commit | <code>a468bf9c3fb1af98d7560a931bb2d715f38f67de</code> (in the history of the built commit) |
+| Event commit | <code>b461c2fef5594cfa0287312393c624514289ad35</code> (in the history of the built commit) |
 
 ## Tools
 
 | | |
 |---|---|
-| epythet | 0.2.12 |
-| Sphinx | 9.1.0 |
+| epythet | 0.2.32 |
+| Sphinx | 9.1.1 |
 | docutils | 0.22.4 |
-| Python | 3.12.14 |
+| Python | 3.12.16 |
 
 ## Configuration as resolved
 
@@ -59,8 +59,8 @@ Latest release: <a href="https://pypi.org/project/ke/0.1.1/">0.1.1</a>, the same
 
 ```bash
 git clone https://github.com/thorwhalen/ke && cd ke
-git checkout a468bf9c3fb1af98d7560a931bb2d715f38f67de
-pip install "epythet==0.2.12"
+git checkout b461c2fef5594cfa0287312393c624514289ad35
+pip install "epythet==0.2.32"
 epythet quickstart . --ignore tests/ scrap/ examples/
 ```
 
