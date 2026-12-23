@@ -131,10 +131,12 @@ publish_marker = "[publish]"
 
 [tool.wads.licence]
 # Fails CI when an installed dependency has a copyleft or non-commercial licence, or
-# states none. Runs from the first dependency on; `wads-licence-check` runs it here.
+# states none, or one the check does not know (such as "MIT AND GPL-3.0-only"). Clear an
+# audited one in [tool.wads.licence.exceptions]. `wads-licence-check` runs it here.
 enabled = true
 include-extras = []
 unknown-is-failure = true
+unclassified-is-failure = true
 
 [tool.wads.ci.docs]
 enabled = true
